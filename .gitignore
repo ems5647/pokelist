@@ -1,0 +1,12 @@
+node_modules
+dist
+
+# local tool state (contains machine paths)
+.impeccable/hook.cache.json
+.impeccable/questions/
+.claude/settings.local.json
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.log

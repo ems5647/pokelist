@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T04:20:02+00:00",
+  "title": "Design System: Pokelist",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Plum Ink",
+        "canonical": "#5a3a5c",
+        "oklch": "oklch(39.9% 0.069 324.7)",
+        "tonalRamp": [
+          "#18001b",
+          "#351837",
+          "#543556",
+          "#755477",
+          "#987499",
+          "#bb97bd",
+          "#e1bae2",
+          "#ffdfff"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Faded Plum",
+        "canonical": "#7d5a7b",
+        "oklch": "oklch(51.6% 0.066 328.4)",
+        "tonalRamp": [
+          "#190019",
+          "#361835",
+          "#553554",
+          "#765474",
+          "#997496",
+          "#bd97ba",
+          "#e2badf",
+          "#ffdfff"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Dust Plum",
+        "canonical": "#a07f9e",
+        "oklch": "oklch(63.8% 0.060 328.2)",
+        "tonalRamp": [
+          "#170217",
+          "#341933",
+          "#533652",
+          "#745572",
+          "#967695",
+          "#ba98b8",
+          "#dfbcdd",
+          "#ffe1ff"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Sugar Paper",
+        "canonical": "#fffafd",
+        "oklch": "oklch(99.0% 0.007 340.4)",
+        "tonalRamp": [
+          "#0d0a0c",
+          "#272426",
+          "#454143",
+          "#646062",
+          "#858183",
+          "#a8a3a6",
+          "#ccc7ca",
+          "#f2edf0"
+        ]
+      },
+      "blush": {
+        "role": "neutral",
+        "displayName": "Blush",
+        "canonical": "#fbe3f1",
+        "oklch": "oklch(93.9% 0.032 341.8)",
+        "tonalRamp": [
+          "#14060f",
+          "#301f29",
+          "#4e3b47",
+          "#6f5a66",
+          "#907b88",
+          "#b49eab",
+          "#d9c1cf",
+          "#ffe7f5"
+        ]
+      },
+      "pink": {
+        "role": "primary",
+        "displayName": "Bubblegum Pink",
+        "canonical": "#f2b5d4",
+        "oklch": "oklch(83.8% 0.081 347.1)",
+        "tonalRamp": [
+          "#200011",
+          "#3f102c",
+          "#602f4a",
+          "#834e6a",
+          "#a66e8c",
+          "#cb91af",
+          "#f1b4d3",
+          "#ffd9f9"
+        ]
+      },
+      "pink-deep": {
+        "role": "tertiary",
+        "displayName": "Deep Pink",
+        "canonical": "#d9739f",
+        "oklch": "oklch(68.4% 0.136 354.1)",
+        "tonalRamp": [
+          "#2c000f",
+          "#500029",
+          "#741547",
+          "#993966",
+          "#bf5c88",
+          "#e67fab",
+          "#ffa3cf",
+          "#ffc8f5"
+        ]
+      },
+      "lilac": {
+        "role": "secondary",
+        "displayName": "Lavender",
+        "canonical": "#c9b3f0",
+        "oklch": "oklch(80.6% 0.088 301.0)",
+        "tonalRamp": [
+          "#130029",
+          "#2d1748",
+          "#4a3569",
+          "#6a558b",
+          "#8b76af",
+          "#ae98d4",
+          "#d2bcfa",
+          "#f8e2ff"
+        ]
+      },
+      "aqua": {
+        "role": "tertiary",
+        "displayName": "Soda Aqua",
+        "canonical": "#a8dcef",
+        "oklch": "oklch(86.5% 0.060 222.4)",
+        "tonalRamp": [
+          "#000f1d",
+          "#002b3a",
+          "#154959",
+          "#38697a",
+          "#598b9c",
+          "#7baec0",
+          "#9fd3e5",
+          "#c3f8ff"
+        ]
+      },
+      "butter": {
+        "role": "secondary",
+        "displayName": "Butter",
+        "canonical": "#ffd97a",
+        "oklch": "oklch(89.8% 0.122 88.1)",
+        "tonalRamp": [
+          "#1f0100",
+          "#3d1c00",
+          "#5c3b00",
+          "#7e5b00",
+          "#a17d0a",
+          "#c5a03f",
+          "#eac565",
+          "#ffea8b"
+        ]
+      },
+      "mint": {
+        "role": "tertiary",
+        "displayName": "Mint",
+        "canonical": "#9fdcb7",
+        "oklch": "oklch(84.3% 0.081 157.5)",
+        "tonalRamp": [
+          "#001400",
+          "#003014",
+          "#0f4f30",
+          "#346f4f",
+          "#56916f",
+          "#79b591",
+          "#9ddab5",
+          "#c1ffda"
+        ]
+      },
+      "rose": {
+        "role": "primary",
+        "displayName": "Berry Rose",
+        "canonical": "#c93d6e",
+        "oklch": "oklch(57.6% 0.180 3.4)",
+        "tonalRamp": [
+          "#370004",
+          "#5e001c",
+          "#850038",
+          "#ac1d57",
+          "#d44877",
+          "#fd6d99",
+          "#ff92bd",
+          "#ffb8e2"
+        ]
+      },
+      "strip": {
+        "role": "primary",
+        "displayName": "Title-Strip Raspberry",
+        "canonical": "#b8507f",
+        "oklch": "oklch(57.8% 0.144 354.3)",
+        "tonalRamp": [
+          "#2e000f",
+          "#520029",
+          "#760e47",
+          "#9c3666",
+          "#c25988",
+          "#e97cab",
+          "#ffa0cf",
+          "#ffc5f5"
+        ]
+      },
+      "ok-ink": {
+        "role": "tertiary",
+        "displayName": "Leaf Ink",
+        "canonical": "#2f7a50",
+        "oklch": "oklch(52.1% 0.100 155.8)",
+        "tonalRamp": [
+          "#001500",
+          "#00320d",
+          "#00512a",
+          "#257248",
+          "#4b9468",
+          "#6eb88a",
+          "#92ddae",
+          "#b7ffd2"
+        ]
+      },
+      "sky-floor": {
+        "role": "neutral",
+        "displayName": "Sky Floor",
+        "canonical": "#f1ddf6",
+        "oklch": "oklch(92.1% 0.040 319.5)",
+        "tonalRamp": [
+          "#120615",
+          "#2d1f31",
+          "#4b3b4f",
+          "#6b5a70",
+          "#8d7b92",
+          "#b09db5",
+          "#d5c1da",
+          "#fbe7ff"
+        ]
+      },
+      "menu-strip": {
+        "role": "neutral",
+        "displayName": "Menu Strip",
+        "canonical": "#f7cfe3",
+        "oklch": "oklch(89.4% 0.052 346.6)",
+        "tonalRamp": [
+          "#19020f",
+          "#371a2a",
+          "#563747",
+          "#775567",
+          "#9a7689",
+          "#be98ac",
+          "#e3bcd0",
+          "#ffe1f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page h1 (2rem), modal card title (1.8rem); Pixelify Sans 600, self-hosted."
+      },
+      "display-lg": {
+        "displayName": "Display Large",
+        "purpose": "Home terminal headline only (2.3rem; 1.8rem mobile)."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Pokelist wordmark; Pixelify Sans 700, \"list\" in rose. Also the editable binder title (1.9rem)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "h2 section and era headings; DotGothic16 (ships 400 only)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3, binder names, PC menu items, tile names."
+      },
+      "label": {
+        "displayName": "Label / Controls",
+        "purpose": "Buttons, tabs, nav, field labels, table headers, chart labels. CSS declares weight 600 but font-synthesis:none renders the shipped 400."
+      },
+      "window-title": {
+        "displayName": "Window Title",
+        "purpose": "Uppercase window title strip text on the raspberry strip."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose and card metadata; M PLUS Rounded 1c covers Japanese names."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Chips and tile metadata (0.76-0.85rem)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "frame-bevel",
+        "value": "9-slice border-image (--f-win / --f-well families)",
+        "purpose": "Primary depth: white top-left highlight, pink bottom-right shade; wells invert it."
+      },
+      {
+        "name": "inset-rule",
+        "value": "inset 0 0 0 2px #5a3a5c",
+        "purpose": "Flat plum outline for badges, pills, bars, checkboxes, box walls."
+      },
+      {
+        "name": "wall-inner-band",
+        "value": "inset 0 0 0 2px #5a3a5c, inset 0 0 0 6px rgba(255,255,255,.55)",
+        "purpose": "Wallpapered box containers."
+      },
+      {
+        "name": "menu-ledge",
+        "value": "0 2px 0 #e7a9c9, 0 6px 14px -6px rgba(90,58,92,.35)",
+        "purpose": "Sticky top menu strip only."
+      },
+      {
+        "name": "box-lift",
+        "value": "0 6px 14px -6px rgba(90,58,92,.4)",
+        "purpose": "Binder spread only (appended to its inset rules)."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 6px 18px rgba(90,58,92,.35)",
+        "purpose": "Large card image in the card modal; sits around the art, never on it."
+      }
+    ],
+    "motion": [
+      {
+        "name": "key-press",
+        "value": "translateY(2px) + well frame swap, instant",
+        "purpose": "Pressed pixel keys."
+      },
+      {
+        "name": "tile-lift",
+        "value": "transform 120ms steps(3)",
+        "purpose": "Tile / dex / set tile hover lift (-3 to -4px)."
+      },
+      {
+        "name": "pocket-snap",
+        "value": "transform 90ms steps(2)",
+        "purpose": "Pocket drag-over scale 1.04."
+      },
+      {
+        "name": "heart-pop",
+        "value": "420ms steps(6)",
+        "purpose": "Heart icon scale .4 -> 1.6 -> .9 -> 1 on favorite."
+      },
+      {
+        "name": "burst",
+        "value": "520ms steps(6) forwards",
+        "purpose": "8 butter/pink sparks fly 30px outward on favorite."
+      },
+      {
+        "name": "box-slide",
+        "value": "260ms steps(5)",
+        "purpose": "Binder pages slide in from +/-40% when paging, like changing PC boxes."
+      },
+      {
+        "name": "modal-pop",
+        "value": "backdrop 160ms steps(4); window 200ms steps(5)",
+        "purpose": "Modal fade + rise from 14px, scale .97."
+      },
+      {
+        "name": "blink",
+        "value": "1s steps(2, jump-none) infinite",
+        "purpose": "Nav cursor, boot caret."
+      },
+      {
+        "name": "bob",
+        "value": "1s steps(2, jump-none) infinite",
+        "purpose": "Dialog advance arrow, 3px."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce) { animation: none; transition: none } on all elements",
+        "purpose": "Global fallback; every animation and transition is disabled."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "1000px",
+        "purpose": "Search and binder layouts stack; filters collapse; terminal stacks."
+      },
+      {
+        "name": "mobile",
+        "value": "760px",
+        "purpose": "Nav becomes scrolling ghost-key row; single-column spread; modal stacks; scenery shrinks."
+      }
+    ],
+    "pixelArt": {
+      "source": "src/px-art.css (generated); generators frames.py, art.py, scene.py were session scratch scripts and are not in the repo",
+      "frames": "12x12 ASCII pixel maps (window bevel and inverted well) drawn as crispEdges SVG data URIs; 4px slice, rendered at 8px (2x). Variants: win, win-pink, win-lilac, btn, btn-down, btn-alt, btn-alt-down, well, slot, chip, chip-on.",
+      "scenery": "--sparkles 120px tile at 240px (4-point sparkles, rings, star, seeded dots); --wall-pink/lilac/aqua/butter/mint/peach 16px tiles at 32px; --moon 24px at 96px; --horizon lilac sea + pink sand 64x36 at 192x108.",
+      "icons": "src/components/PixelIcon.jsx: authored pixel SVG set (heart, heartOutline, close, left, right, down, cursor, search, trash, sparkle, check, plus, minus, star, box, link, download, upload, refresh).",
+      "provenance": "Code-led build: no image generation. Concept roll ran degraded (no challenger directions, no boards); the world was the impeccable pick card \"Bill's PC Storage\", chosen by the user."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Pixel Key",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pink pixel key for the main action; presses down 2px into its well frame.",
+      "html": "<button class=\"ds-btn\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 7 7\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"1\" y=\"0\" width=\"3\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"1\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"1\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"2\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"2\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"3\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"3\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"1\" y=\"4\" width=\"4\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"5\" width=\"2\" height=\"1\" fill=\"currentColor\"/><rect x=\"5\" y=\"6\" width=\"2\" height=\"1\" fill=\"currentColor\"/></svg> Search</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23fbd3e6'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='2' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='2' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='3' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='3' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='4' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='4' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='5' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='5' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='6' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='6' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='7' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='7' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='8' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='8' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23fbd3e6'/><rect x='2' y='9' width='8' height='1' fill='%23f2b5d4'/><rect x='10' y='9' width='1' height='1' fill='%23d98ab4'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23d98ab4'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-size:16px;letter-spacing:.03em;padding:1px 10px 3px;min-height:42px;line-height:1.2;cursor:pointer}.ds-btn:hover{filter:saturate(1.15) brightness(1.03)}.ds-btn:active{border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23d98ab4'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='2' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='2' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='3' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='3' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='4' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='4' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='5' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='5' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='6' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='6' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='7' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='7' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='8' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='8' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23d98ab4'/><rect x='2' y='9' width='8' height='1' fill='%23eaa6c8'/><rect x='10' y='9' width='1' height='1' fill='%23fbd3e6'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23fbd3e6'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\");transform:translateY(2px)}.ds-btn:focus-visible{outline:3px dashed #d9739f;outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Pixel Key",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Lilac-white key for secondary actions, resting tabs and box labels.",
+      "html": "<button class=\"ds-btn-ghost\">All favorites</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;gap:8px;border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffffff'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffffff'/><rect x='2' y='2' width='8' height='1' fill='%23f6efff'/><rect x='10' y='2' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffffff'/><rect x='2' y='3' width='8' height='1' fill='%23f6efff'/><rect x='10' y='3' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffffff'/><rect x='2' y='4' width='8' height='1' fill='%23f6efff'/><rect x='10' y='4' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffffff'/><rect x='2' y='5' width='8' height='1' fill='%23f6efff'/><rect x='10' y='5' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffffff'/><rect x='2' y='6' width='8' height='1' fill='%23f6efff'/><rect x='10' y='6' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffffff'/><rect x='2' y='7' width='8' height='1' fill='%23f6efff'/><rect x='10' y='7' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffffff'/><rect x='2' y='8' width='8' height='1' fill='%23f6efff'/><rect x='10' y='8' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffffff'/><rect x='2' y='9' width='8' height='1' fill='%23f6efff'/><rect x='10' y='9' width='1' height='1' fill='%23cdb9ef'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23cdb9ef'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-size:16px;letter-spacing:.03em;padding:1px 10px 3px;min-height:42px;line-height:1.2;cursor:pointer}.ds-btn-ghost:hover{filter:saturate(1.15) brightness(1.03)}.ds-btn-ghost:active{border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23cdb9ef'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='2' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='2' width='1' height='1' fill='%23ffffff'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='3' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='3' width='1' height='1' fill='%23ffffff'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='4' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='4' width='1' height='1' fill='%23ffffff'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='5' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='5' width='1' height='1' fill='%23ffffff'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='6' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='6' width='1' height='1' fill='%23ffffff'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='7' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='7' width='1' height='1' fill='%23ffffff'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='8' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='8' width='1' height='1' fill='%23ffffff'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23cdb9ef'/><rect x='2' y='9' width='8' height='1' fill='%23ebe0fb'/><rect x='10' y='9' width='1' height='1' fill='%23ffffff'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23ffffff'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\");transform:translateY(2px)}.ds-btn-ghost:focus-visible{outline:3px dashed #d9739f;outline-offset:3px}"
+    },
+    {
+      "name": "Input Well",
+      "kind": "input",
+      "refersTo": "input-well",
+      "description": "Sunk pixel well; focus swaps to the butter frame.",
+      "html": "<input class=\"ds-input\" placeholder=\"Umbreon, Pikachu ex...\">",
+      "css": ".ds-input{border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23e9cfe0'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='2' width='8' height='1' fill='%23fffafd'/><rect x='10' y='2' width='1' height='1' fill='%23ffffff'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='3' width='8' height='1' fill='%23fffafd'/><rect x='10' y='3' width='1' height='1' fill='%23ffffff'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='4' width='8' height='1' fill='%23fffafd'/><rect x='10' y='4' width='1' height='1' fill='%23ffffff'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='5' width='8' height='1' fill='%23fffafd'/><rect x='10' y='5' width='1' height='1' fill='%23ffffff'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='6' width='8' height='1' fill='%23fffafd'/><rect x='10' y='6' width='1' height='1' fill='%23ffffff'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='7' width='8' height='1' fill='%23fffafd'/><rect x='10' y='7' width='1' height='1' fill='%23ffffff'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='8' width='8' height='1' fill='%23fffafd'/><rect x='10' y='8' width='1' height='1' fill='%23ffffff'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23e9cfe0'/><rect x='2' y='9' width='8' height='1' fill='%23fffafd'/><rect x='10' y='9' width='1' height='1' fill='%23ffffff'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23ffffff'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'M PLUS Rounded 1c',system-ui,sans-serif;font-size:15px;padding:2px 6px;min-height:40px;min-width:240px}.ds-input::placeholder{color:#a07f9e;opacity:1}.ds-input:focus{outline:none;border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffe7a8'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='2' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='2' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='3' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='3' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='4' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='4' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='5' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='5' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='6' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='6' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='7' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='7' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='8' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='8' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='9' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='9' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23e8b64c'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\")}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Filter chip with optional pixel code prefix; butter frame when on.",
+      "html": "<span class=\"ds-chips\"><button class=\"ds-chip\"><b>SIR</b> Special Illustration</button><button class=\"ds-chip on\"><b>JP</b> Japanese</button></span>",
+      "css": ".ds-chips{display:flex;gap:4px;flex-wrap:wrap}.ds-chip{display:inline-flex;align-items:center;gap:5px;border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffffff'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffffff'/><rect x='2' y='2' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='2' width='1' height='1' fill='%23efcde0'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffffff'/><rect x='2' y='3' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='3' width='1' height='1' fill='%23efcde0'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffffff'/><rect x='2' y='4' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='4' width='1' height='1' fill='%23efcde0'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffffff'/><rect x='2' y='5' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='5' width='1' height='1' fill='%23efcde0'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffffff'/><rect x='2' y='6' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='6' width='1' height='1' fill='%23efcde0'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffffff'/><rect x='2' y='7' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='7' width='1' height='1' fill='%23efcde0'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffffff'/><rect x='2' y='8' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='8' width='1' height='1' fill='%23efcde0'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffffff'/><rect x='2' y='9' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='9' width='1' height='1' fill='%23efcde0'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23efcde0'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'M PLUS Rounded 1c',system-ui,sans-serif;padding:0 3px;min-height:32px;font-size:13px;font-weight:500;line-height:1.2;cursor:pointer}.ds-chip b{font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-weight:400;letter-spacing:.03em}.ds-chip:hover{border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23fde9f3'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='2' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='2' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='3' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='3' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='4' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='4' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='5' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='5' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='6' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='6' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='7' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='7' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='8' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='8' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='9' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='9' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23eeb3d1'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\")}.ds-chip.on{border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffe7a8'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='2' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='2' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='3' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='3' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='4' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='4' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='5' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='5' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='6' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='6' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='7' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='7' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='8' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='8' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffe7a8'/><rect x='2' y='9' width='8' height='1' fill='%23ffd97a'/><rect x='10' y='9' width='1' height='1' fill='%23e8b64c'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23e8b64c'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\");font-weight:700}.ds-chip:focus-visible{outline:3px dashed #d9739f;outline-offset:3px}"
+    },
+    {
+      "name": "Pixel Window",
+      "kind": "card",
+      "refersTo": "window",
+      "description": "9-slice window with raspberry scan-lined title strip; the base container of every surface.",
+      "html": "<section class=\"ds-win\"><div class=\"ds-win-title\"><span class=\"ds-ic\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 7 7\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"1\" y=\"0\" width=\"3\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"1\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"1\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"2\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"2\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"3\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"3\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"1\" y=\"4\" width=\"4\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"5\" width=\"2\" height=\"1\" fill=\"currentColor\"/><rect x=\"5\" y=\"6\" width=\"2\" height=\"1\" fill=\"currentColor\"/></svg></span>POKELIST PC</div><p>Accessed POKELIST PC.</p></section>",
+      "css": ".ds-win{border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffffff'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffffff'/><rect x='2' y='2' width='8' height='1' fill='%23fffafd'/><rect x='10' y='2' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffffff'/><rect x='2' y='3' width='8' height='1' fill='%23fffafd'/><rect x='10' y='3' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffffff'/><rect x='2' y='4' width='8' height='1' fill='%23fffafd'/><rect x='10' y='4' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffffff'/><rect x='2' y='5' width='8' height='1' fill='%23fffafd'/><rect x='10' y='5' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffffff'/><rect x='2' y='6' width='8' height='1' fill='%23fffafd'/><rect x='10' y='6' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffffff'/><rect x='2' y='7' width='8' height='1' fill='%23fffafd'/><rect x='10' y='7' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffffff'/><rect x='2' y='8' width='8' height='1' fill='%23fffafd'/><rect x='10' y='8' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffffff'/><rect x='2' y='9' width='8' height='1' fill='%23fffafd'/><rect x='10' y='9' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23f2c4dc'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'M PLUS Rounded 1c',system-ui,sans-serif;padding:0 12px 14px;max-width:360px}.ds-win-title{display:flex;align-items:center;gap:10px;margin:-8px -20px 12px;padding:6px 12px 6px 14px;font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-size:16px;letter-spacing:.04em;text-transform:uppercase;color:#fffafd;background:repeating-linear-gradient(180deg,transparent 0 4px,rgba(255,255,255,.14) 4px 6px),#b8507f;border-bottom:2px solid #5a3a5c}.ds-ic{color:#ffd97a;display:inline-flex}.ds-win p{margin:0}"
+    },
+    {
+      "name": "Menu Strip Nav",
+      "kind": "nav",
+      "refersTo": "menu-strip",
+      "description": "Sticky scan-lined top bar; active link turns rose with a blinking pixel cursor.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">Poke<em>list</em></span><a href=\"#\">Pokémon</a><a href=\"#\" class=\"active\"><i class=\"ds-cur\"></i>Favorites <span class=\"ds-pill\">5</span></a><a href=\"#\">Binders</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:14px;padding:8px 20px;background:repeating-linear-gradient(180deg,transparent 0 4px,rgba(255,255,255,.35) 4px 6px),#f7cfe3;border-bottom:2px solid #5a3a5c;box-shadow:0 2px 0 #e7a9c9,0 6px 14px -6px rgba(90,58,92,.35);font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;}.ds-brand{font-family:'Pixelify Sans','DotGothic16',sans-serif;font-weight:700;font-size:22px;letter-spacing:.03em}.ds-brand em{font-style:normal;color:#c93d6e}.ds-nav a{position:relative;display:flex;align-items:center;gap:6px;padding:6px 10px 6px 22px;color:#5a3a5c;text-decoration:none;font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-size:16px}.ds-nav a.active{color:#c93d6e}.ds-cur{position:absolute;left:6px;width:6px;height:10px;background:#5a3a5c;clip-path:polygon(0 0,100% 50%,0 100%);animation:ds-blink 1s steps(2,jump-none) infinite}.ds-pill{background:#fffafd;box-shadow:inset 0 0 0 2px #5a3a5c;padding:0 6px;font-size:12px;line-height:1.5;color:#5a3a5c}.ds-nav a:focus-visible{outline:3px dashed #d9739f;outline-offset:3px}@keyframes ds-blink{50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.ds-cur{animation:none}}"
+    },
+    {
+      "name": "Card Tile with Heart Key",
+      "kind": "custom",
+      "refersTo": "fav-button",
+      "description": "PC slot: unaltered 63:88 card art above a caption row; the heart key lives in the caption, never on the art.",
+      "html": "<div class=\"ds-tile\"><div class=\"ds-art\"></div><div class=\"ds-cap\"><div><b>Umbreon ex</b><small>Prismatic Evolutions</small><i>Special Illustration Rare</i></div><button class=\"ds-fav on\" aria-pressed=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 7 7\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><rect x=\"1\" y=\"0\" width=\"2\" height=\"1\" fill=\"currentColor\"/><rect x=\"4\" y=\"0\" width=\"2\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"1\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"1\" y=\"1\" width=\"2\" height=\"1\" fill=\"#fff\"/><rect x=\"3\" y=\"1\" width=\"4\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"2\" width=\"1\" height=\"1\" fill=\"currentColor\"/><rect x=\"1\" y=\"2\" width=\"1\" height=\"1\" fill=\"#fff\"/><rect x=\"2\" y=\"2\" width=\"5\" height=\"1\" fill=\"currentColor\"/><rect x=\"0\" y=\"3\" width=\"7\" height=\"1\" fill=\"currentColor\"/><rect x=\"1\" y=\"4\" width=\"5\" height=\"1\" fill=\"currentColor\"/><rect x=\"2\" y=\"5\" width=\"3\" height=\"1\" fill=\"currentColor\"/><rect x=\"3\" y=\"6\" width=\"1\" height=\"1\" fill=\"currentColor\"/></svg></button></div></div>",
+      "css": ".ds-tile{width:180px;display:flex;flex-direction:column;border:8px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffffff'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffffff'/><rect x='2' y='2' width='8' height='1' fill='%23fffafd'/><rect x='10' y='2' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffffff'/><rect x='2' y='3' width='8' height='1' fill='%23fffafd'/><rect x='10' y='3' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffffff'/><rect x='2' y='4' width='8' height='1' fill='%23fffafd'/><rect x='10' y='4' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffffff'/><rect x='2' y='5' width='8' height='1' fill='%23fffafd'/><rect x='10' y='5' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffffff'/><rect x='2' y='6' width='8' height='1' fill='%23fffafd'/><rect x='10' y='6' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffffff'/><rect x='2' y='7' width='8' height='1' fill='%23fffafd'/><rect x='10' y='7' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffffff'/><rect x='2' y='8' width='8' height='1' fill='%23fffafd'/><rect x='10' y='8' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffffff'/><rect x='2' y='9' width='8' height='1' fill='%23fffafd'/><rect x='10' y='9' width='1' height='1' fill='%23f2c4dc'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23f2c4dc'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 8px stretch;background:none;font-variant-ligatures:none;font-synthesis:none;color:#5a3a5c;font-family:'M PLUS Rounded 1c',system-ui,sans-serif;transition:transform 120ms steps(3)}.ds-tile:hover{transform:translateY(-4px);border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23fde9f3'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='2' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='2' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='3' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='3' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='4' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='4' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='5' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='5' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='6' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='6' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='7' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='7' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='8' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='8' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='9' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='9' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23eeb3d1'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\")}.ds-art{margin:4px 4px 0;aspect-ratio:63/88;border-radius:4.5%/3.2%;background:linear-gradient(160deg,#3b3f6b,#6a5aa8)}.ds-cap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:6px;padding:6px 2px 2px 6px}.ds-cap b{display:block;font-family:'DotGothic16','M PLUS Rounded 1c',system-ui,sans-serif;font-weight:400;font-size:16px}.ds-cap small{display:block;color:#7d5a7b;font-size:12px}.ds-cap i{font-style:normal;color:#c93d6e;font-size:11px;font-weight:700}.ds-fav{width:38px;height:38px;padding:0;display:flex;align-items:center;justify-content:center;border:6px solid transparent;border-image:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23ffffff'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23ffffff'/><rect x='2' y='2' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='2' width='1' height='1' fill='%23efcde0'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23ffffff'/><rect x='2' y='3' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='3' width='1' height='1' fill='%23efcde0'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23ffffff'/><rect x='2' y='4' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='4' width='1' height='1' fill='%23efcde0'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23ffffff'/><rect x='2' y='5' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='5' width='1' height='1' fill='%23efcde0'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23ffffff'/><rect x='2' y='6' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='6' width='1' height='1' fill='%23efcde0'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23ffffff'/><rect x='2' y='7' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='7' width='1' height='1' fill='%23efcde0'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23ffffff'/><rect x='2' y='8' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='8' width='1' height='1' fill='%23efcde0'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23ffffff'/><rect x='2' y='9' width='8' height='1' fill='%23fff6fb'/><rect x='10' y='9' width='1' height='1' fill='%23efcde0'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23efcde0'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\") 4 fill / 6px stretch;background:none;color:#7d5a7b;cursor:pointer}.ds-fav:hover{color:#c93d6e}.ds-fav.on{color:#c93d6e;border-image-source:url(\"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' shape-rendering='crispEdges'><rect x='2' y='0' width='8' height='1' fill='%235a3a5c'/><rect x='1' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='1' width='8' height='1' fill='%23fde9f3'/><rect x='10' y='1' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='2' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='2' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='2' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='2' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='3' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='3' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='3' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='3' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='4' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='4' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='4' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='4' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='5' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='5' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='5' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='5' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='6' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='6' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='6' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='6' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='7' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='7' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='7' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='7' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='8' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='8' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='8' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='8' width='1' height='1' fill='%235a3a5c'/><rect x='0' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='9' width='1' height='1' fill='%23fde9f3'/><rect x='2' y='9' width='8' height='1' fill='%23fbe3f1'/><rect x='10' y='9' width='1' height='1' fill='%23eeb3d1'/><rect x='11' y='9' width='1' height='1' fill='%235a3a5c'/><rect x='1' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='10' width='8' height='1' fill='%23eeb3d1'/><rect x='10' y='10' width='1' height='1' fill='%235a3a5c'/><rect x='2' y='11' width='8' height='1' fill='%235a3a5c'/></svg>\")}.ds-fav:focus-visible{outline:3px dashed #d9739f;outline-offset:3px}@media (prefers-reduced-motion:reduce){.ds-tile{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Bill's PC Storage",
+    "overview": "**Creative North Star: \"Bill's PC Storage\"**\n\nPokelist is a pastel PC storage system rendered as a full pixel world. Searching is the Pokédex terminal, favorites are your party, and binders are PC Boxes with wallpapers. Every surface is a pixel window: a 9-slice stepped-corner frame with a plum outline, a white top-left highlight and a pink bottom-right shade, often topped by a scan-lined title strip. Behind all of it sits a pink-sparkle sky in stepped lilac-to-peach bands, with a pixel moon top-right and a lilac sea and pink sand shore along the bottom edge.\n\nThe chrome is dense and toy-like, but the card art is the hero. Card images sit in frames and on box wallpapers and are never covered, cropped, tinted or overlaid. Every key, like the favorite heart, lives in the caption row under the art. The pixel world comes from authored geometry: hand-authored ASCII pixel maps turned into SVG data URIs (`src/px-art.css`), and an authored pixel icon set (`src/components/PixelIcon.jsx`). The build was code-led, with no image generation anywhere.\n\nBody text stays readable. The pixel faces carry display and controls, and a rounded Japanese-capable sans carries prose and card metadata, so Japanese card names render properly.",
+    "keyCharacteristics": [
+      "9-slice pixel frames (`border-image`, 8px slice width) on every window, button, chip, input and slot; no CSS radius on chrome.",
+      "Plum ink (never black) for outlines, text and 2px inset rules.",
+      "Pastel fills (pink, lilac, butter, mint, aqua) carry state; rose and strip are the only saturated colors and both are tuned for contrast.",
+      "Stepped motion only (`steps()`), with every animation and transition turned off under reduced motion.",
+      "Card art stays unaltered and uncovered, at the physical 63:88 card ratio."
+    ],
+    "rules": [
+      {
+        "name": "The Plum Not Black Rule",
+        "body": "All outlines, text and rules use plum ink (#5a3a5c) or its two tints. No pure black anywhere in the chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Contrast-Tuned Accent Rule",
+        "body": "Text-bearing accents use rose (#c93d6e) or strip (#b8507f), never the pastel pinks. Pastel pinks are fills; they never carry text color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Butter Means On Rule",
+        "body": "A butter fill (#ffd97a, chip-on frame) marks the active, selected or focused element: chips, focused inputs, pockets under drag.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Fake Weight Rule",
+        "body": "`font-synthesis: none` covers every classed element, button, link, label and table header. DotGothic16 ships only 400, so the CSS `font-weight: 600` on pixel-font elements renders at 400 by design. Never let the browser smear a bold over a pixel face.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Ligatures Rule",
+        "body": "`font-variant-ligatures: none` on `*`. Pixel faces must not fuse glyphs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Display Is Rare Rule",
+        "body": "Pixelify Sans appears only on h1, the brand, the modal title and the binder title. Controls and labels use DotGothic16.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bevel Not Blur Rule",
+        "body": "Raised and sunk come from the 9-slice frame art (window vs. well), not box-shadow. The three soft shadows above are the full allowance.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Press Down Rule",
+        "body": "A pressed key swaps to its well frame and moves `translateY(2px)`.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do frame every surface with a 9-slice from `src/px-art.css` (8px border-image, `fill`), and leave the element background `none`.",
+      "Do keep card art unaltered and uncovered. Put keys, badges and labels in the caption row or outside the art's corner, and hold the 63:88 ratio.",
+      "Do use PixelIcon for every icon. Add new icons as authored pixel SVG paths in `PixelIcon.jsx`.",
+      "Do animate with `steps()` timing (90–520ms) and rely on the global reduced-motion rule that disables all animation and transition.",
+      "Do use rose (#c93d6e) for text accents and strip (#b8507f) behind paper text; both were tuned for contrast.",
+      "Do keep `font-variant-ligatures: none` and `font-synthesis: none` in place.",
+      "Do show focus as a 3px dashed deep-pink outline with a 3px offset, or a butter frame swap on inputs and pockets."
+    ],
+    "donts": [
+      "Don't use Unicode glyphs (▶ ★ ♥ ✕) as icons.",
+      "Don't apply CSS `border-radius` to chrome. Only card images get the card-corner radius.",
+      "Don't add blurred shadows beyond the three listed in Elevation & Depth. Depth is the frame bevel.",
+      "Don't use smooth easing curves for UI motion.",
+      "Don't set text in the pastel pinks or in pink-deep (#d9739f) on light fills, or put paper text on pink-deep.",
+      "Don't use pure black, or a system display face, for headings.",
+      "Don't use official Pokémon or Riot logos or marks."
+    ]
+  }
+}
